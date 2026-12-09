@@ -24,8 +24,9 @@ export const Profile = () => {
       </div>
       <h1 className="hero-title">Minju Yoo</h1>
       <div className="hero-affiliation">
+        <p>2nd-year M.S. Student</p>
         <p>
-          2nd-year M.S. Student, <a href="https://www.kaist.ac.kr/">KAIST School of Computing</a>
+          <a href="https://www.kaist.ac.kr/">KAIST School of Computing</a>
         </p>
         <p>
           <span className="affiliation-label">Labs:</span> <a href="https://cstlab.org/">CSTL</a>, <a href="https://www.kixlab.org/">KIXLAB</a>
