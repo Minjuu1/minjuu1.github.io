@@ -71,7 +71,7 @@ export const About = () => {
         I am currently applying to PhD programs for Fall 2027, where I plan to pursue this research further.
       </p>
       <p className="hero-description">
-        Outside of research, I enjoy swimming and learning languages on Duolingo, and I'm currently studying German! If you share similar research interests or would just like to chat, feel free to reach out via{' '}
+        Outside of research, I enjoy swimming and learning languages on Duolingo, and I'm currently studying German! If you share similar research interests and would like to discuss ideas, feel free to reach out via{' '}
         <a href="mailto:minjuyoo@kaist.ac.kr">email</a>.
       </p>
     </section>
