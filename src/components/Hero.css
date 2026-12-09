@@ -28,6 +28,10 @@
   margin: 0 0 0.125rem;
 }
 
+.affiliation-label {
+  color: #9ca3af;
+}
+
 .hero-affiliation a {
   color: var(--accent);
   text-decoration: none;
