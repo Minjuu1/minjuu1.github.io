@@ -64,7 +64,7 @@ export const About = () => {
         <a href="https://www.ewha.ac.kr/">Ewha Womans University</a>, and I have worked between education and computing since then.
       </p>
       <p className="hero-description">
-        I design and study conversational AI agents that proactively guide students' learning, particularly in discussion-based settings. Drawing on Human-Computer Interaction and the Learning Sciences, I am interested in how an agent can understand each student's context from their interactions and use it to decide when and how to guide. Such guidance also has to fit the classroom it is used in, so I study how teachers, who know their students and instructional goals well, can adapt it to their own classes. Through this work, I hope to develop AI technologies that are deployed and sustained in real classrooms in close collaboration with teachers.
+        I design and study AI agents that proactively guide students' learning, particularly in discussion-based settings. Drawing on Human-Computer Interaction and the Learning Sciences, I am interested in how an agent can understand each student's context to decide when and how to guide. Since every classroom differs, I also study how teachers can translate their expertise into AI guidance and student-AI interaction in their own classes. Through this work, I hope to develop AI technologies that are sustained in real classrooms in close collaboration with teachers.
       </p>
       <p className="hero-description">
         I am currently applying to PhD programs for Fall 2027, where I plan to pursue this research further.
