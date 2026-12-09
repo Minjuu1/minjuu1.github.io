@@ -11,8 +11,8 @@ export const Projects = [
   },
   {
     id: 'english-chatbot',
-    title: 'Textbook Reading Discussions with Two AI Agents in Middle School English Classes',
+    title: 'Post-Reading Discussions with AI Agents in Middle School English Classes',
     description:
-      'With a middle school English teacher, we are building an environment where students read their textbook and discuss it with two AI agents.',
+      "In collaboration with a middle school English teacher, we are designing an environment where students discuss their textbook readings with two AI agents. We are examining how the teacher's observations across lessons can inform revisions to the agents' guidance.",
   },
 ];
